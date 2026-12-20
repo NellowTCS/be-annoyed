@@ -29,7 +29,7 @@
     "@eslint/css": "^2.0.0",
     "@eslint/js": "^10.0.1",
     "@eslint/markdown": "^9.0.0",
-    "@vite-pwa/assets-generator": "^1.0.1",
+    "@vite-pwa/assets-generator": "^2.0.0",
     "cross-env": "^10.1.0",
     "eslint": "^10.2.1",
     "globals": "^17.5.0",
